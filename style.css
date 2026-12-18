@@ -13,8 +13,11 @@ body { font-family: "AlegreyaSans", sans-serif; color: var(--ink); font-size: 18
 a { color: var(--accent); }
 .wrap { max-width: 1080px; margin-left: auto; margin-right: auto; padding: 0 24px; }
 
-.hero { border-bottom: 1px solid var(--brass-rim); background: #000; }
-.hero-img { width: 100%; height: auto; max-height: 760px; object-fit: cover; object-position: center top; display: block; margin: 0 auto; }
+.hero { border-bottom: 1px solid var(--brass-rim); background: var(--ground); }
+@media (min-width: 1441px) {
+  .hero-img { -webkit-mask-image: linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%); mask-image: linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%); }
+}
+.hero-img { width: 100%; max-width: 1440px; height: auto; aspect-ratio: 1920 / 990; display: block; margin: 0 auto; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 main section { margin-top: 56px; }
